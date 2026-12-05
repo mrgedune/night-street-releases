@@ -1,11 +1,11 @@
 {
-  "version": "0.3.38",
-  "notes": "Fix the wallpaper flashing between worlds: only the world on screen runs (#2)",
-  "pub_date": "2026-12-05T02:36:16Z",
+  "version": "0.3.37",
+  "notes": "Tests: 30 s timeout, so the long simulations pass on the slower Windows build runner (Desktop runs 31-35 timed out)",
+  "pub_date": "2026-12-05T02:37:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjg1Zk9jdnBKYjY0Q1JwOHd6NlY5UVcrNVMrMWpkcU5hc0FjUXIzRzdZOHkrL3pEbXd5ZTRSNnZsWSt3WmljK2ZtZVpnb2tsUENzUG5TTUNyUHV4cFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM4MTczCWZpbGU6TmlnaHQgU3RyZWV0XzAuMy4zOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM4Ck5kUHJHUGxMUWFJakZzUGRlQStLVVdLMi90b3ZQckw1WmV0OStRajJkZFZhYzlSL0lOYVk3UDRWNXJPS3dJV1Rnd3VaUk0yWDdkMHRDaE1hMXl6UENRPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.38/Night-Street_0.3.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRno2WHl0ZjZ6VGU2dGI2VmtBU2hFNm5CYlBCQUJOZzBPUGJkSmpGVGVDMXYvS0RXODIvSTB6SWxpc211ZEpOcDUxNG92U0Y0Z25MN0RMd1lZNENyY0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM4MjY0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy4zN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM3CmtLRndibmtDN0VBS3FUTDZhb0hBemxpTUZLWDRQZWNVdUVpRHVuYTZoTER1d3hPWng4OW1iWm9BajZ2VElLR0grOWxLaGM5V0dFQm0rSmJYbHpOVUJnPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.37/Night-Street_0.3.37_x64-setup.exe"
     }
   }
 }
