@@ -1,11 +1,11 @@
 {
-  "version": "0.3.41",
-  "notes": "Sea: zoom out, captions top right; each world keeps its own pace (#5)",
-  "pub_date": "2026-12-05T13:37:51Z",
+  "version": "0.3.42",
+  "notes": "Arrange the block: places in the gaps and the pavement's small things (#7)",
+  "pub_date": "2026-12-05T15:42:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRndXSUQxZTIzTmQrWWVMeUJ2MUh3c2l2dXRiUjJaOUpBRlFLWHV3S0NHdHVMVy9KcHhKUTIrZzNtZmlPbG55VUhObU5XazRCK0xZdHpqRUw2MmVNd2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc3ODQ4CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQxCmJBbFJDeGFuWlp4aGFDSmVsTXZZS2Q5ZDk4emsvM1F6QU9BcTV5QWlZUTZDVkRpUkQ3RzhhcUQxb0FXaktyMTdONEJ3ME1BZkhsMGhUbHJwT1J2ZERRPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.41/Night-Street_0.3.41_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjY5RUd1OU5sd2dqcGY1WEV6RTQ4U0M3VUNtVFhOL0VCazZHYUVUQWgrbGtpSEovWlpJMFFEWkhYMXNqMVNYNXlXTWlRaVhFczNHUXZ4d0R5U1dpbGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1MzM4CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQyClBXNWZ1ci9kSE9yRnV4NE9DTWR0V1RUMGd5bjJYYXhFWktoQ3pISW5UZnluZnBLZGFzTVZaTW9aQmQ0cGhPQ1RnVDdGVXNVQUVsMTJCRit3VUNPc0NnPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.42/Night-Street_0.3.42_x64-setup.exe"
     }
   }
 }
