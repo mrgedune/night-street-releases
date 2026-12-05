@@ -1,0 +1,11 @@
+{
+  "version": "0.3.36",
+  "notes": "Update channels: every build goes to beta first, a Promote to stable workflow, and a Beta / Stable switch in the tray",
+  "pub_date": "2026-12-05T02:29:12Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRnlhNlNoSmgwSUhSZ0dOMDFMeEREV0svQktSdU01UzBaNXVYdHhxNzVLaVlDWFFGRzVVSGZnSnV5VjYzL002RldJS2ZUVXNCVnRhRVJ5MFBYK1VyaVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM3NzQ5CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy4zNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM2ClJxdm9EZG1abG5UV1Y3ektrS1ZzUk5ocEJzWWhCYjJLSVhXZXg1c1pzZURsblh4bkVjL2lOU1NZOGlwZ21zanBlS2pZSmhMMmk2dmdRemRkM0QzeUN3PT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.36/Night-Street_0.3.36_x64-setup.exe"
+    }
+  }
+}
