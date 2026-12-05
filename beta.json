@@ -1,11 +1,11 @@
 {
-  "version": "0.3.37",
-  "notes": "Tests: 30 s timeout, so the long simulations pass on the slower Windows build runner (Desktop runs 31-35 timed out)",
-  "pub_date": "2026-12-05T02:37:46Z",
+  "version": "0.3.39",
+  "notes": "Primordial Sea, a richer look: the tank view, a camera that follows the life, captions, creatures drawn as creatures, and water that moves (#3)",
+  "pub_date": "2026-12-05T04:53:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRno2WHl0ZjZ6VGU2dGI2VmtBU2hFNm5CYlBCQUJOZzBPUGJkSmpGVGVDMXYvS0RXODIvSTB6SWxpc211ZEpOcDUxNG92U0Y0Z25MN0RMd1lZNENyY0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM4MjY0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy4zN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM3CmtLRndibmtDN0VBS3FUTDZhb0hBemxpTUZLWDRQZWNVdUVpRHVuYTZoTER1d3hPWng4OW1iWm9BajZ2VElLR0grOWxLaGM5V0dFQm0rSmJYbHpOVUJnPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.37/Night-Street_0.3.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRi9zVFFQZmxhbFQ4UnBWb0xxMnpGK0xHRFlMWE04eDJwN0lqRU0zaFJ3QndYM2lqNlNjU1F2U3M3VTV5MlZvcFhoYWoyZWtuM1gzcTViTlVXOWV1N1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NDE0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM5CjhiMjl5WHd6MERLOVh4MmVlTXZJTXUwTWZhRWVxejkrQnNIeVZxRDIxR1RXWUplT0tpRjhpSU94aFNNODlDS28xQ0xaRERtM29pTjlRcDNsSGVTaEFnPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.39/Night-Street_0.3.39_x64-setup.exe"
     }
   }
 }
