@@ -1,11 +1,11 @@
 {
-  "version": "0.3.43",
-  "notes": "Sea: life leaves the vents (vents live and die, drifting young, roaming, giving up on crowds); real-science captions (#6)",
-  "pub_date": "2026-12-05T15:44:58Z",
+  "version": "0.3.44",
+  "notes": "Sea: from one cell to creatures to land (body plans, size, the island) (#8)",
+  "pub_date": "2026-12-05T23:02:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjcxYm1TZCtqY3pJemY3M2w1UEt4eHBaWmZLY0RYNSsvUG16ZlI2RVNTK1RXakxobVU0ampHUlA5bm1yRy9sMW8reEYyNVlpZXdNL3dDcHYrRVNCaGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1NDk1CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQzCnA4cWkwM1RONUZLb2hwT2JOVFVNdXo0SVFVK0R0cTJoa1I3a3hJb2dwbzlycjY4M1Boa29kU2pod3pjUWJRa1FvWE9PdGNCL0dvRkd1bVRFL21rNENnPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.43/Night-Street_0.3.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjEyT08wOWZSckhaN2lXa2VqakdGOEUweTZKZ2txWHNCcWMvTDIraWp5amdLWU9pM2k0NXdvR0FoVlZTSEJTdTYwZlhFMS9TajcyZDZzamtEWlZlOVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTExNzI5CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ0ClczOEtZMHdVUHRnUzlPK2F5U3QzNWQ0RFRhWDdtajRQZzBmM2tsRk82bTM1Tm9GR1ZNMmkxaTR6RXc5NDd5ZVMySngvUjByNFJGem9GelliUmhyVUNnPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.44/Night-Street_0.3.44_x64-setup.exe"
     }
   }
 }
