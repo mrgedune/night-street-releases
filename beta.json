@@ -1,11 +1,11 @@
 {
-  "version": "0.3.39",
-  "notes": "Primordial Sea, a richer look: the tank view, a camera that follows the life, captions, creatures drawn as creatures, and water that moves (#3)",
-  "pub_date": "2026-12-05T04:53:37Z",
+  "version": "0.3.40",
+  "notes": "Primordial Sea: a week-long sea, with oxygen, iron, eruptions, ice ages, a meteor and the rock's record (#4)",
+  "pub_date": "2026-12-05T12:14:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRi9zVFFQZmxhbFQ4UnBWb0xxMnpGK0xHRFlMWE04eDJwN0lqRU0zaFJ3QndYM2lqNlNjU1F2U3M3VTV5MlZvcFhoYWoyZWtuM1gzcTViTlVXOWV1N1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NDE0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjM5CjhiMjl5WHd6MERLOVh4MmVlTXZJTXUwTWZhRWVxejkrQnNIeVZxRDIxR1RXWUplT0tpRjhpSU94aFNNODlDS28xQ0xaRERtM29pTjlRcDNsSGVTaEFnPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.39/Night-Street_0.3.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRnlTNi9LcnFCUVgxbm9NbGJ3V0NRckt2UmVVdGw2M3orNkFwK1ArbGJZRkV6K2FRWVYvcGl4ckc3alVrVmdTUTVuL09RTzhsTU1sakt4T1hRMDU0Y3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcyODgxCWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQwCkNJVFZqdzRscXF6R0JOUHRKZjRmRHlqaUZvV2k5a3hQNkhqbUQ2TGRJYjR1RTRWaGQwOHdFWGREb1VrRmlCY3grNW9IOXJwZzk0ZXFlaWI4UVFlRkJnPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.40/Night-Street_0.3.40_x64-setup.exe"
     }
   }
 }
