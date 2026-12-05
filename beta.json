@@ -1,11 +1,11 @@
 {
-  "version": "0.3.42",
-  "notes": "Arrange the block: places in the gaps and the pavement's small things (#7)",
-  "pub_date": "2026-12-05T15:42:19Z",
+  "version": "0.3.43",
+  "notes": "Sea: life leaves the vents (vents live and die, drifting young, roaming, giving up on crowds); real-science captions (#6)",
+  "pub_date": "2026-12-05T15:44:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjY5RUd1OU5sd2dqcGY1WEV6RTQ4U0M3VUNtVFhOL0VCazZHYUVUQWgrbGtpSEovWlpJMFFEWkhYMXNqMVNYNXlXTWlRaVhFczNHUXZ4d0R5U1dpbGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1MzM4CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQyClBXNWZ1ci9kSE9yRnV4NE9DTWR0V1RUMGd5bjJYYXhFWktoQ3pISW5UZnluZnBLZGFzTVZaTW9aQmQ0cGhPQ1RnVDdGVXNVQUVsMTJCRit3VUNPc0NnPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.42/Night-Street_0.3.42_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjcxYm1TZCtqY3pJemY3M2w1UEt4eHBaWmZLY0RYNSsvUG16ZlI2RVNTK1RXakxobVU0ampHUlA5bm1yRy9sMW8reEYyNVlpZXdNL3dDcHYrRVNCaGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1NDk1CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQzCnA4cWkwM1RONUZLb2hwT2JOVFVNdXo0SVFVK0R0cTJoa1I3a3hJb2dwbzlycjY4M1Boa29kU2pod3pjUWJRa1FvWE9PdGNCL0dvRkd1bVRFL21rNENnPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.43/Night-Street_0.3.43_x64-setup.exe"
     }
   }
 }
