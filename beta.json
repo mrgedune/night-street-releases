@@ -1,11 +1,11 @@
 {
-  "version": "0.3.46",
-  "notes": "Sea: the sea's time: start a new sea, jump to a moment in a sea's life, or go back (#10)",
-  "pub_date": "2026-12-06T00:13:05Z",
+  "version": "0.3.47",
+  "notes": "Sea: the seabed seed bank, for more kinds of life late in the week (#12)",
+  "pub_date": "2026-12-06T08:08:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjVnMzlZMjgyTFA3K2ZsOU9VVGowa3pSV0xlWFNDdFpjdU9kclJwUjByb09JMTB5dmo5YUI2QnVTYnFUeDNrdU12ZTRsL2dFRkt3M1FsQjh0VVE4Y0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE1OTgzCWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ2CmEwRWFRbXFZRE54YXA1QjQvWi9VUHlBakloQnEzWm9zUENoZkQvTmlPTkM3ZUQ4R0xrYkZWT282ZTFJcTJWZUZUMFdGSUVqdHVmYXF5ZGZxYmJzdEFnPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.46/Night-Street_0.3.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjBrZ2RoRkUzakpyZUJmcTdHN2tscC9taHczQUxLWXJYVUxJeGVqSXI3VEZDNXRTWmJqYWszcDJabVFsZlR4UXNmMm50MG5ablVpVDh2VmJISkh6L3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NDg5CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ3CjhxNHNOSFZZMXNwWlpKR0NoSHZ3Z1M3S1hGSlk3SVAydTM0ek5IOXoxcFdXSGFJNkZYc01GK2pzd2JoT09NbW81bWF2UEtGRnBRaEJzVU9WTDB4N0F3PT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.47/Night-Street_0.3.47_x64-setup.exe"
     }
   }
 }
