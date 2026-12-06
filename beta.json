@@ -1,11 +1,11 @@
 {
-  "version": "0.3.45",
-  "notes": "Life events, the last three: mess and tidying, sofas that wear out and get replaced, moving the furniture round, and a corner shop a neighbour opens",
-  "pub_date": "2026-12-05T23:49:39Z",
+  "version": "0.3.46",
+  "notes": "Sea: the sea's time: start a new sea, jump to a moment in a sea's life, or go back (#10)",
+  "pub_date": "2026-12-06T00:13:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjNQamhGSDVabFlXZFplZXlPNFQ0blg5WndMbW0rQjFRRE1kaFRkU3hwbnpuK3EyVGp5S09TeVlIR1dXQ0FRK24yVFNXVW9PWGdEa3JQclRXOG5JckFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0NTc0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ1CmI4bU5BRVFPbkI2WGgvK29vS1g2cTJzMDd4M0xpUWlTcVJWSktLdFlpK0lLMkRMc3NnZnZseTkrc0FCR1NZMGZTM09Yd09MbWdXUGZMT1hjclBLcEFRPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.45/Night-Street_0.3.45_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjVnMzlZMjgyTFA3K2ZsOU9VVGowa3pSV0xlWFNDdFpjdU9kclJwUjByb09JMTB5dmo5YUI2QnVTYnFUeDNrdU12ZTRsL2dFRkt3M1FsQjh0VVE4Y0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE1OTgzCWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ2CmEwRWFRbXFZRE54YXA1QjQvWi9VUHlBakloQnEzWm9zUENoZkQvTmlPTkM3ZUQ4R0xrYkZWT282ZTFJcTJWZUZUMFdGSUVqdHVmYXF5ZGZxYmJzdEFnPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.46/Night-Street_0.3.46_x64-setup.exe"
     }
   }
 }
