@@ -1,11 +1,11 @@
 {
-  "version": "0.3.47",
-  "notes": "Sea: the seabed seed bank, for more kinds of life late in the week (#12)",
-  "pub_date": "2026-12-06T08:08:11Z",
+  "version": "0.3.48",
+  "notes": "Sea: creatures think with a real worm's brain; one rare one gets a fruit fly's (#9)",
+  "pub_date": "2026-12-08T11:34:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjBrZ2RoRkUzakpyZUJmcTdHN2tscC9taHczQUxLWXJYVUxJeGVqSXI3VEZDNXRTWmJqYWszcDJabVFsZlR4UXNmMm50MG5ablVpVDh2VmJISkh6L3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NDg5CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ3CjhxNHNOSFZZMXNwWlpKR0NoSHZ3Z1M3S1hGSlk3SVAydTM0ek5IOXoxcFdXSGFJNkZYc01GK2pzd2JoT09NbW81bWF2UEtGRnBRaEJzVU9WTDB4N0F3PT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.47/Night-Street_0.3.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRitzWjgyMVhSYkhuT0JVODhOTkFaNGM1dVE2eEJYNXdLZkZMOUJjUkY0SjB2bzhQZDZoYlVXODJUOG0wTjdmWURCb0lCajY4ZnNXQlFFY3ZOK0tXMWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5Njc2CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ4CmJWUkR2ZzU3NktCOHFZYkJNTWZ4QU1IMDVyaUlTUlF1TUVmUG84NWQ0cmF0Qk9lSEZTVXc2OXRMTzJjTW01d1dXY28yUzlIZW15STQ3cVVtdjRaYUR3PT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.48/Night-Street_0.3.48_x64-setup.exe"
     }
   }
 }
