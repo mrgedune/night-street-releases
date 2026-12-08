@@ -1,11 +1,11 @@
 {
-  "version": "0.3.48",
-  "notes": "Sea: creatures think with a real worm's brain; one rare one gets a fruit fly's (#9)",
-  "pub_date": "2026-12-08T11:34:41Z",
+  "version": "0.3.49",
+  "notes": "Looks: every district its own city; tower build, material and house types in Arrange the block (#11)",
+  "pub_date": "2026-12-08T11:36:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRitzWjgyMVhSYkhuT0JVODhOTkFaNGM1dVE2eEJYNXdLZkZMOUJjUkY0SjB2bzhQZDZoYlVXODJUOG0wTjdmWURCb0lCajY4ZnNXQlFFY3ZOK0tXMWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5Njc2CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ4CmJWUkR2ZzU3NktCOHFZYkJNTWZ4QU1IMDVyaUlTUlF1TUVmUG84NWQ0cmF0Qk9lSEZTVXc2OXRMTzJjTW01d1dXY28yUzlIZW15STQ3cVVtdjRaYUR3PT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.48/Night-Street_0.3.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjY5emxEZU11UU0wVG82RTQ3VFhQU1RNTmtiNGZqeHR6ZWNDcTFYV1JtR2hsQk9CODB4d3pwRmtrVU9zdHR3aHJFMzdTQVNjMmdJdStMakxzTjJwZFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5Nzg0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ5CjNzM0s3OFczcHdVdnFFSmxnbnV5RFkrWWdOMW5NMnJzY1RUeUN6UDNsa05RYzgrc1pKR3cyZEhiYXU3V1o1djFWcndDVlZZQmZBTzNQb0VLYzRrNUFRPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.49/Night-Street_0.3.49_x64-setup.exe"
     }
   }
 }
