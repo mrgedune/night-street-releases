@@ -1,11 +1,11 @@
 {
-  "version": "0.3.49",
-  "notes": "Looks: every district its own city; tower build, material and house types in Arrange the block (#11)",
-  "pub_date": "2026-12-08T11:36:26Z",
+  "version": "0.3.50",
+  "notes": "Security: Tauri 2.13.1, serde_json 1.0.157, zip 9, vitest 5, Actions node24 (#15)",
+  "pub_date": "2026-12-16T19:51:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjY5emxEZU11UU0wVG82RTQ3VFhQU1RNTmtiNGZqeHR6ZWNDcTFYV1JtR2hsQk9CODB4d3pwRmtrVU9zdHR3aHJFMzdTQVNjMmdJdStMakxzTjJwZFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5Nzg0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQ5CjNzM0s3OFczcHdVdnFFSmxnbnV5RFkrWWdOMW5NMnJzY1RUeUN6UDNsa05RYzgrc1pKR3cyZEhiYXU3V1o1djFWcndDVlZZQmZBTzNQb0VLYzRrNUFRPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.49/Night-Street_0.3.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRi9qdnJlakNnOUlZeUhtRzI2Q2NhdHJJdG8rcnpaUnZWOC9JWnFKWjZIZXFKV2d1OUl6UUMvRUI4bWRFejB1cmZxSjhDaVRxZVpmaVp5SjRqSS9rMndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUwNjYyCWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjUwCngxaTNOVzRMeFlYR054VjY5bHFUQmkwQlVwOUVaMTZGNUU2STBXM0pEdktocUpxclVMSkJ4RnMzS1d1dWRKRGdlaU4xT1BBUVlIQWdBU3h5ZzNubUF3PT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.50/Night-Street_0.3.50_x64-setup.exe"
     }
   }
 }
