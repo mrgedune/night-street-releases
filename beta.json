@@ -1,11 +1,11 @@
 {
-  "version": "0.3.50",
-  "notes": "Security: Tauri 2.13.1, serde_json 1.0.157, zip 9, vitest 5, Actions node24 (#15)",
-  "pub_date": "2026-12-16T19:51:07Z",
+  "version": "0.3.51",
+  "notes": "Inspector: in a window, click someone or something to pin its page and drill through it (#13)",
+  "pub_date": "2027-01-01T12:05:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRi9qdnJlakNnOUlZeUhtRzI2Q2NhdHJJdG8rcnpaUnZWOC9JWnFKWjZIZXFKV2d1OUl6UUMvRUI4bWRFejB1cmZxSjhDaVRxZVpmaVp5SjRqSS9rMndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUwNjYyCWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjUwCngxaTNOVzRMeFlYR054VjY5bHFUQmkwQlVwOUVaMTZGNUU2STBXM0pEdktocUpxclVMSkJ4RnMzS1d1dWRKRGdlaU4xT1BBUVlIQWdBU3h5ZzNubUF3PT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.50/Night-Street_0.3.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjIyUGxwUlVta1NhdU51Qms5akQxV1BjTUtOcWlsRGtHYUduK2x2QWxNUkFxYTJMS3dRa1llcm5jSGZZeFRlY1VXaGJuREhHc3RVL0xVbGFhUkNFUXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1MTE4CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjUxClluU1pUcGJCbGl1N3puQnliTXdsRWRkRGNIT20xbTRxZnpBUnpaczYvcUdDd0sxUk9TcmpJV1AwZVFyMzZ6akVyMTV2QzloenFiZEFaMVJMTGhCR0R3PT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.51/Night-Street_0.3.51_x64-setup.exe"
     }
   }
 }
