@@ -1,11 +1,11 @@
 {
-  "version": "0.3.51",
-  "notes": "Inspector: in a window, click someone or something to pin its page and drill through it (#13)",
-  "pub_date": "2027-01-01T12:05:22Z",
+  "version": "0.3.52",
+  "notes": "The city journal: a scrapbook of the moments you saw happen, with a snapshot of each and a quiet score (#14)",
+  "pub_date": "2027-01-01T12:17:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjIyUGxwUlVta1NhdU51Qms5akQxV1BjTUtOcWlsRGtHYUduK2x2QWxNUkFxYTJMS3dRa1llcm5jSGZZeFRlY1VXaGJuREhHc3RVL0xVbGFhUkNFUXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1MTE4CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjUxClluU1pUcGJCbGl1N3puQnliTXdsRWRkRGNIT20xbTRxZnpBUnpaczYvcUdDd0sxUk9TcmpJV1AwZVFyMzZ6akVyMTV2QzloenFiZEFaMVJMTGhCR0R3PT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.51/Night-Street_0.3.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRnovcGFPRllnQ3RWWEwrY2RsWVFTNy9OTnNUY1A4SnVKemRWZWtEbFRackdFUk5Sd3RpWFJNSDFkQU1yRk5PdE16d1R1eGN4c2JnZ3VUVk1nVGdEdHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1ODc0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjUyCldndEc1RlZuYk83czlmOG9tNmI4TVhubllWSkN5eFk2Ui9paTZmWUFIMXZIOVhTNFRCNjd3OExsSU5SV0twZ0lLWXlKZDlkREJDNHlNMmtZeHZVUUJRPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.52/Night-Street_0.3.52_x64-setup.exe"
     }
   }
 }
