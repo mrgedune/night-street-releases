@@ -1,11 +1,11 @@
 {
-  "version": "0.3.55",
-  "notes": "New look: no dark box in the sky on wide screens, and clean attic windows (#18)",
-  "pub_date": "2027-01-02T13:58:01Z",
+  "version": "0.3.56",
+  "notes": "Underglow: a cave where every living thing makes its own light (#19)",
+  "pub_date": "2027-01-02T15:40:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRnhMcTBQbXBpelRUNjduVWFhUU1nd1JWMVpsTjVsZkJhalhveU1XTk5NR2MrRFhsTnBWUHhyUXZaK0FXaWFPV0QvTEw4eFV1bnVPRjJHV2Nwblh1MkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk4Mjc5CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjU1CkYxMzUycEZ6cVIycXZ2aTZ5MWd1b2pKWVQzWDhidGE1RHlxZ1UwRnFHWmxHRmpMUmgrTm5yNGl4TmRkS1JsWW85N1FZU3RzY2JOYTlyRm9iczhEL0RRPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.55/Night-Street_0.3.55_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRjQvL2hTR1BRMDJYalZLSHJ0V3dWSThVdU4veklqZVlEWlRzbUkvK0JHQTVXbkQ3NktUSXFsMTNqNnRKNjVtNi8ySXkvbU56OWRhUnh2RXV2UXBxZ1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA0NDA4CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjU2CmhlUnF1MXRyYnI4ODZmWEpUSUtRUzJZK3IzZDV6dWJPOTJlb2xjNXJObFhXOG1DR0JZNk9zV3g0dkUyV1lnbkVFemRXcWE3M0puTkxtQ05Ydmdad0RBPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.56/Night-Street_0.3.56_x64-setup.exe"
     }
   }
 }
