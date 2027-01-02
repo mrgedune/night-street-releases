@@ -1,11 +1,11 @@
 {
-  "version": "0.3.54",
-  "notes": "The city starts in its new look: real lamps and shadows, and a wet road that mirrors the street (#17)",
-  "pub_date": "2027-01-02T13:44:26Z",
+  "version": "0.3.55",
+  "notes": "New look: no dark box in the sky on wide screens, and clean attic windows (#18)",
+  "pub_date": "2027-01-02T13:58:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRi8rTnZoQlE2Y2NFTENKaW54S09CcUVkODQ4SjROeXNXWCthV2ZIOENMZHcxakdSSVN3Z1JrRHd2a2FtZDF0T2h5WlprU2pHM2FscmcxajFidG9vbEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk3NDY0CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjU0CmJPKzk3TnNUUlQzQldzNU56TVZqMTFWbGRpR1VlaVAvZU5kRnFvdU1QQUptK0g3VW10bmFhdnhURS9qME0xcjRYbW9EdU5HOERISTc3eTh4bkh5R0JnPT0K",
-      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.54/Night-Street_0.3.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNy96VkZScVFjRnhMcTBQbXBpelRUNjduVWFhUU1nd1JWMVpsTjVsZkJhalhveU1XTk5NR2MrRFhsTnBWUHhyUXZaK0FXaWFPV0QvTEw4eFV1bnVPRjJHV2Nwblh1MkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk4Mjc5CWZpbGU6TmlnaHQgU3RyZWV0XzAuMy41NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjU1CkYxMzUycEZ6cVIycXZ2aTZ5MWd1b2pKWVQzWDhidGE1RHlxZ1UwRnFHWmxHRmpMUmgrTm5yNGl4TmRkS1JsWW85N1FZU3RzY2JOYTlyRm9iczhEL0RRPT0K",
+      "url": "https://github.com/mrgedune/night-street-releases/releases/download/v0.3.55/Night-Street_0.3.55_x64-setup.exe"
     }
   }
 }
